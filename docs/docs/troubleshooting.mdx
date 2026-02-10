@@ -90,6 +90,8 @@ function HomeScreen() {
 
 The sheet does not have control over how React Native renders components and may lead to rendering issues. To resolve this, try to minimize the use of `flex=1` in your content styles. Instead, use fixed `height` or employ `flexGrow`, `flexBasis`, etc., to manage your layout requirements.
 
+Make sure that the sheet component is not nested inside a `ScrollView` or any other container that may interfere with its layout. For best results, place the sheet at the topmost parent level in the component tree.
+
 ## Xcode and EAS Build Issues
 
 ### Xcode Version
